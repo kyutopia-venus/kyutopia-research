@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research — Nautilus Trading Research</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+  <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur sticky top-0 z-50">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/" class="text-lg font-semibold tracking-tight">⚓ Nautilus Research</a>
+      <div class="hidden md:flex gap-6 text-sm text-slate-300">
+        <a href="/research.html" class="text-white">Research</a>
+        <a href="/charts.html" class="hover:text-white">Charts</a>
+        <a href="/methodology.html" class="hover:text-white">Methodology</a>
+        <a href="/status.html" class="hover:text-white">Status</a>
+        <a href="/contact.html" class="hover:text-white">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-16">
+    <h1 class="text-4xl font-bold tracking-tight">Strategy Research Overview</h1>
+    <p class="mt-4 text-slate-400 leading-relaxed max-w-3xl">
+      Public research outputs derived from our own data pipelines and strategy ledgers.
+      Examples shown here use sample-safe data; production datasets remain under internal access only.
+    </p>
+
+    <!-- Instruments -->
+    <section class="mt-14">
+      <h2 class="text-xl font-bold mb-6">Current Instruments</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="text-emerald-400 text-xs uppercase tracking-wider">CME Micro</div>
+          <div class="mt-2 font-bold text-lg">MNQ</div>
+          <div class="text-xs text-slate-500">Nasdaq-100</div>
+        </div>
+        <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="text-emerald-400 text-xs uppercase tracking-wider">CME Micro</div>
+          <div class="mt-2 font-bold text-lg">MES</div>
+          <div class="text-xs text-slate-500">S&amp;P 500</div>
+        </div>
+        <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="text-emerald-400 text-xs uppercase tracking-wider">CME Micro</div>
+          <div class="mt-2 font-bold text-lg">MYM</div>
+          <div class="text-xs text-slate-500">Dow Jones</div>
+        </div>
+        <div class="p-4 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="text-emerald-400 text-xs uppercase tracking-wider">Crypto Perp</div>
+          <div class="mt-2 font-bold text-lg">BTC</div>
+          <div class="text-xs text-slate-500">USDT Perp</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Types -->
+    <section class="mt-14">
+      <h2 class="text-xl font-bold mb-6">Research Types</h2>
+      <ul class="space-y-3">
+        <li class="p-4 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="font-semibold">SignalMaker-style Bollinger / STD strategies</div>
+          <div class="text-sm text-slate-400 mt-1">Mean-reversion and volatility-band entries with walk-forward validation.</div>
+        </li>
+        <li class="p-4 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="font-semibold">Diagonal Support / Resistance flip research</div>
+          <div class="text-sm text-slate-400 mt-1">Pivot-based trendline reversion with multi-timeframe confirmation.</div>
+        </li>
+        <li class="p-4 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="font-semibold">ORB / VWAP studies</div>
+          <div class="text-sm text-slate-400 mt-1">Opening-range breakout and session-VWAP relative behavior research.</div>
+        </li>
+        <li class="p-4 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="font-semibold">Paper-trading and shadow-trading diagnostics</div>
+          <div class="text-sm text-slate-400 mt-1">Live-data simulated execution traces used for operational validation only.</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Example Metrics -->
+    <section class="mt-14">
+      <h2 class="text-xl font-bold mb-6">Example Metrics Reported</h2>
+      <div class="overflow-x-auto rounded-lg border border-slate-800">
+        <table class="w-full text-sm">
+          <thead class="bg-slate-900/80 text-slate-300">
+            <tr>
+              <th class="text-left px-4 py-3 font-semibold">Metric</th>
+              <th class="text-left px-4 py-3 font-semibold">Description</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800 text-slate-400">
+            <tr><td class="px-4 py-3 text-slate-300">Net PnL</td><td class="px-4 py-3">After estimated round-trip costs.</td></tr>
+            <tr><td class="px-4 py-3 text-slate-300">Trade count</td><td class="px-4 py-3">Total trades over the test window.</td></tr>
+            <tr><td class="px-4 py-3 text-slate-300">Win rate</td><td class="px-4 py-3">Share of winning trades.</td></tr>
+            <tr><td class="px-4 py-3 text-slate-300">Weekly return</td><td class="px-4 py-3">Weekly aggregated PnL series.</td></tr>
+            <tr><td class="px-4 py-3 text-slate-300">Weekly loss distribution</td><td class="px-4 py-3">Histogram of negative weekly results.</td></tr>
+            <tr><td class="px-4 py-3 text-slate-300">Monthly / weekly positive-rate</td><td class="px-4 py-3">Share of positive periods.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Disclosure -->
+    <section class="mt-14">
+      <div class="p-5 rounded-xl bg-amber-950/30 border border-amber-900/60 text-sm text-amber-200 leading-relaxed">
+        Sample reports may use illustrative data. Research outputs are not investment advice and do not represent realized live profits.
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 mt-16">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row justify-between gap-6 text-sm text-slate-400">
+      <div>
+        <div class="font-semibold text-slate-300">Nautilus Trading Research</div>
+        <div class="mt-1 text-xs">Public research dashboard — no live execution.</div>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2">
+        <a href="/privacy.html" class="hover:text-white">Privacy</a>
+        <a href="/terms.html" class="hover:text-white">Terms</a>
+        <a href="/contact.html" class="hover:text-white">Contact</a>
+        <a href="/status.html" class="hover:text-white">Status</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

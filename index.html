@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nautilus Trading Research — Public Futures Research Dashboard</title>
+  <meta name="description" content="Free public futures strategy research dashboard for OHLCV charts, backtest markers, and paper-trading examples." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+  <!-- Header -->
+  <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur sticky top-0 z-50">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/" class="text-lg font-semibold tracking-tight">⚓ Nautilus Research</a>
+      <div class="hidden md:flex gap-6 text-sm text-slate-300">
+        <a href="/research.html" class="hover:text-white">Research</a>
+        <a href="/charts.html" class="hover:text-white">Charts</a>
+        <a href="/methodology.html" class="hover:text-white">Methodology</a>
+        <a href="/status.html" class="hover:text-white">Status</a>
+        <a href="/contact.html" class="hover:text-white">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-6 py-24 md:py-32">
+    <h1 class="text-4xl md:text-6xl font-bold tracking-tight leading-tight">
+      Nautilus Trading Research
+    </h1>
+    <p class="mt-6 text-lg md:text-xl text-slate-300 max-w-3xl leading-relaxed">
+      Free public futures strategy research dashboard for OHLCV charts, backtest markers,
+      and paper-trading examples.
+    </p>
+    <div class="mt-10 flex flex-wrap gap-4">
+      <a href="/research.html"
+         class="px-6 py-3 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold transition">
+        View Research
+      </a>
+      <a href="/methodology.html"
+         class="px-6 py-3 rounded-lg border border-slate-700 hover:border-slate-500 transition">
+        Read Methodology
+      </a>
+    </div>
+  </section>
+
+  <!-- What It Shows -->
+  <section class="max-w-6xl mx-auto px-6 py-16 border-t border-slate-800">
+    <h2 class="text-2xl md:text-3xl font-bold mb-12">What It Shows</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-6 rounded-xl bg-slate-900/60 border border-slate-800">
+        <div class="text-emerald-400 text-sm font-semibold uppercase tracking-wider">Data</div>
+        <h3 class="mt-3 text-xl font-bold">Market Data Visualization</h3>
+        <p class="mt-3 text-slate-400 leading-relaxed">
+          MNQ, MES, MYM, and BTC OHLCV candles from our own data pipelines.
+        </p>
+      </div>
+      <div class="p-6 rounded-xl bg-slate-900/60 border border-slate-800">
+        <div class="text-emerald-400 text-sm font-semibold uppercase tracking-wider">Signals</div>
+        <h3 class="mt-3 text-xl font-bold">Strategy Markers</h3>
+        <p class="mt-3 text-slate-400 leading-relaxed">
+          Entry, exit, direction, PnL, and exit reason markers for backtests and paper-trading examples.
+        </p>
+      </div>
+      <div class="p-6 rounded-xl bg-slate-900/60 border border-slate-800">
+        <div class="text-emerald-400 text-sm font-semibold uppercase tracking-wider">Reports</div>
+        <h3 class="mt-3 text-xl font-bold">Research Transparency</h3>
+        <p class="mt-3 text-slate-400 leading-relaxed">
+          Monthly, weekly, and yearly summaries with risk notes and failed-strategy records.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Important Notice -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <div class="p-6 rounded-xl bg-amber-950/30 border border-amber-900/60">
+      <p class="text-amber-200 text-sm leading-relaxed">
+        <strong class="text-amber-100">Important Notice:</strong>
+        This website is for research and visualization only. It does not provide investment advice,
+        account management, brokerage execution, or live order routing.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 mt-16">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row justify-between gap-6 text-sm text-slate-400">
+      <div>
+        <div class="font-semibold text-slate-300">Nautilus Trading Research</div>
+        <div class="mt-1 text-xs">Public research dashboard — no live execution.</div>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2">
+        <a href="/privacy.html" class="hover:text-white">Privacy</a>
+        <a href="/terms.html" class="hover:text-white">Terms</a>
+        <a href="/contact.html" class="hover:text-white">Contact</a>
+        <a href="/status.html" class="hover:text-white">Status</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

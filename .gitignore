@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# logs / screenshots
+*.log
+*.jpeg
+*.png
+.playwright-mcp/
+
+# local
+node_modules/
+dist/
+.cache/

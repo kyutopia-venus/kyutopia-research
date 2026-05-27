@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charts — Nautilus Trading Research</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+  <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur sticky top-0 z-50">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/" class="text-lg font-semibold tracking-tight">⚓ Nautilus Research</a>
+      <div class="hidden md:flex gap-6 text-sm text-slate-300">
+        <a href="/research.html" class="hover:text-white">Research</a>
+        <a href="/charts.html" class="text-white">Charts</a>
+        <a href="/methodology.html" class="hover:text-white">Methodology</a>
+        <a href="/status.html" class="hover:text-white">Status</a>
+        <a href="/contact.html" class="hover:text-white">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-16">
+    <h1 class="text-4xl font-bold tracking-tight">Public Chart Dashboard</h1>
+    <p class="mt-4 text-slate-400 leading-relaxed max-w-3xl">
+      The chart dashboard will display candles from our own datafeed and strategy markers from
+      public research ledgers. TradingView Advanced Charts integration is planned after access approval.
+    </p>
+
+    <!-- Placeholder Chart -->
+    <div class="mt-10 rounded-xl border border-slate-800 bg-slate-900/40 p-8 md:p-12">
+      <div class="text-center py-16">
+        <div class="text-6xl mb-4">📊</div>
+        <h2 class="text-2xl font-bold">Chart Preview Coming Soon</h2>
+        <p class="mt-3 text-slate-400">
+          Production chart will load OHLCV data from our custom UDF-compatible API.
+        </p>
+      </div>
+    </div>
+
+    <!-- Planned Features -->
+    <section class="mt-14">
+      <h2 class="text-xl font-bold mb-6">Planned Public Chart Features</h2>
+      <div class="grid md:grid-cols-2 gap-5">
+        <div class="p-5 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="font-semibold text-emerald-400 text-sm uppercase tracking-wider">Symbols</div>
+          <div class="mt-2 text-slate-300">MNQ · MES · MYM · BTC</div>
+        </div>
+        <div class="p-5 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="font-semibold text-emerald-400 text-sm uppercase tracking-wider">Timeframes</div>
+          <div class="mt-2 text-slate-300">1m · 2m · 5m · 10m · 15m · 30m · 1H · 4H</div>
+        </div>
+        <div class="p-5 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="font-semibold text-emerald-400 text-sm uppercase tracking-wider">Marker Layers</div>
+          <div class="mt-2 text-slate-300">Backtest · Shadow · Paper · None</div>
+        </div>
+        <div class="p-5 rounded-lg bg-slate-900/60 border border-slate-800">
+          <div class="font-semibold text-emerald-400 text-sm uppercase tracking-wider">Marker Details</div>
+          <div class="mt-2 text-slate-300 text-sm">side · entry/exit time · PnL · exit reason · strategy version</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Integration Boundary -->
+    <section class="mt-14">
+      <h2 class="text-xl font-bold mb-6">Integration Boundary</h2>
+      <ul class="space-y-2 text-slate-400 text-sm leading-relaxed">
+        <li>• <code class="text-slate-200">/api/history</code> returns public-safe OHLCV only.</li>
+        <li>• <code class="text-slate-200">/api/marks</code> returns public-safe research markers only.</li>
+        <li>• No brokerage order endpoint exposed to public clients.</li>
+        <li>• No account or credentials exposed in any response.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 mt-16">
+    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col md:flex-row justify-between gap-6 text-sm text-slate-400">
+      <div>
+        <div class="font-semibold text-slate-300">Nautilus Trading Research</div>
+        <div class="mt-1 text-xs">Public research dashboard — no live execution.</div>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-2">
+        <a href="/privacy.html" class="hover:text-white">Privacy</a>
+        <a href="/terms.html" class="hover:text-white">Terms</a>
+        <a href="/contact.html" class="hover:text-white">Contact</a>
+        <a href="/status.html" class="hover:text-white">Status</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
